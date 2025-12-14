@@ -2,7 +2,7 @@
       "name": "Portfolio Interactive Canvas",
       "version": "0.1.0",
       "private": true,
-      "homepage": "https://cheetah7027.github.io/new-portfolio",
+      "homepage": "https://cheetah7027.github.io/new-portfolio1",
       "dependencies": {
             "@radix-ui/react-accordion": "^1.2.3",
             "@radix-ui/react-alert-dialog": "^1.1.6",
